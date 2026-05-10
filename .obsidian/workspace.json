@@ -32,9 +32,21 @@
               "icon": "lucide-book-up",
               "title": "Registro de cambios 1.10.6"
             }
+          },
+          {
+            "id": "37b17f839d699f55",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Registro de cambios 1.11.4"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -182,7 +194,7 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "8922f4c03ed0f14b",
+  "active": "37b17f839d699f55",
   "lastOpenFiles": [
     "PROYECTOS JAVI/PostgreSQL.md",
     "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
