@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
+                "file": "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fundamentos"
+              "title": "APUNTES RECUPERACIÓN"
             }
           },
           {
@@ -49,16 +49,17 @@
             "id": "1140ca2535922825",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.12.7"
+                "file": "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Registro de cambios 1.12.7"
+              "icon": "lucide-file",
+              "title": "Fundamentos"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -179,12 +180,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema"
+              "title": "Esquema de APUNTES RECUPERACIÓN"
             }
           }
         ],
@@ -206,10 +208,11 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "1140ca2535922825",
+  "active": "f770acf18ac379cc",
   "lastOpenFiles": [
-    "PROYECTOS JAVI/PostgreSQL.md",
+    "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/HOLA.md",
     "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
+    "PROYECTOS JAVI/PostgreSQL.md",
     "PROYECTOS JAVI/PostgreSQL",
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/Pasted image 20250607184619.png",
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
