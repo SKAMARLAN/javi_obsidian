@@ -37,12 +37,14 @@
             "id": "37b17f839d699f55",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.11.4"
+                "file": "2026-10-14.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Registro de cambios 1.11.4"
+              "icon": "lucide-file",
+              "title": "2026-10-14"
             }
           },
           {
@@ -59,7 +61,8 @@
               "title": "Fundamentos"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -180,13 +183,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
+                "file": "2026-10-14.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema de APUNTES RECUPERACIÓN"
+              "title": "Esquema de 2026-10-14"
             }
           }
         ],
@@ -208,14 +211,16 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "f770acf18ac379cc",
+  "active": "37b17f839d699f55",
   "lastOpenFiles": [
-    "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/HOLA.md",
+    "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
     "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
+    "Sin título.canvas",
+    "2026-10-14.md",
+    "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/HOLA.md",
     "PROYECTOS JAVI/PostgreSQL.md",
     "PROYECTOS JAVI/PostgreSQL",
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/Pasted image 20250607184619.png",
-    "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN"
   ]
 }
