@@ -60,6 +60,23 @@
             }
           },
           {
+            "id": "fc5ce33136f0c94c",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Sin título.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Sin título"
+            }
+          },
+          {
             "id": "1140ca2535922825",
             "type": "leaf",
             "state": {
@@ -74,7 +91,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -197,6 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Sudoku App/Sin título.base",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -224,12 +242,15 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "099d0550873c7ebf",
+  "active": "9c7183e7d09a77d5",
   "lastOpenFiles": [
+    "Sudoku App/Server",
+    "Sin título.canvas",
+    "Sudoku App/Sin título.base",
+    "2026-10-14.md",
+    "Sudoku App",
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
     "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
-    "Sin título.canvas",
-    "2026-10-14.md",
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/HOLA.md",
     "PROYECTOS JAVI/PostgreSQL.md",
     "PROYECTOS JAVI/PostgreSQL",
