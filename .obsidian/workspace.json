@@ -48,6 +48,18 @@
             }
           },
           {
+            "id": "099d0550873c7ebf",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.14.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Registro de cambios 1.14.4"
+            }
+          },
+          {
             "id": "1140ca2535922825",
             "type": "leaf",
             "state": {
@@ -62,7 +74,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -82,7 +94,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -183,13 +197,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2026-10-14.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema de 2026-10-14"
+              "title": "Esquema"
             }
           }
         ],
@@ -211,7 +224,7 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "37b17f839d699f55",
+  "active": "099d0550873c7ebf",
   "lastOpenFiles": [
     "PROYECTOS JAVI/EXAMEN RECUPERACIÓN/APUNTES RECUPERACIÓN.md",
     "PROYECTOS JAVI/PostgreSQL/Fundamentos.md",
