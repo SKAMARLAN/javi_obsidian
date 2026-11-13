@@ -21,14 +21,35 @@
             "id": "d539c257c2dc320c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "canvas",
+              "state": {
+                "file": "Sin título.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Sin título"
+            }
+          },
+          {
+            "id": "54bfa50b6674544b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Hubble Space/Staff/Sin título.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "Sin título"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -151,6 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Hubble Space/Staff/Sin título.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -178,10 +200,15 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "d539c257c2dc320c",
+  "active": "54bfa50b6674544b",
   "lastOpenFiles": [
+    "Hubble Space/Staff/Sin título.md",
+    "Hubble Space/Timeline",
+    "Hubble Space/Menu",
+    "Hubble Space/Schedule",
+    "Hubble Space/Staff",
+    "Hubble Space",
     "Sin título.canvas",
-    "Sin nombre",
     "Sudoku App/Server",
     "Sudoku App/Sin título.base",
     "2026-10-14.md",
