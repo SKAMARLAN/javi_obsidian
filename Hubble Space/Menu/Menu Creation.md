@@ -1,7 +1,6 @@
 2 Menus
 1 Breakfast / Lunch 20 items
 1 Dinner / Night 20 items afternoon pasta
-
 1 Snacks 20 items
 1 Desserts 10 items
 
@@ -10,5 +9,5 @@
 
 food platter
 
-Sunday spanish food or someday
+Sunday spanish food or someday (paella, patatas bravas, pimientos piquillo rellenos, padron, )
 
