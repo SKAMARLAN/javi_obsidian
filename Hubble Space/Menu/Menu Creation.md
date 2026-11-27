@@ -11,3 +11,5 @@ food platter
 
 Sunday spanish food or someday (paella, patatas bravas, pimientos piquillo rellenos, padron)
 
+hashbrown in pan (ideas)
+
