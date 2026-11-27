@@ -1,5 +1,6 @@
 2 sous chef talk with Aldi
 
+
 | Monday      | Tuesday     | Wednesday   | Thursday  | Friday      | Saturday    | Sunday      |
 | ----------- | ----------- | ----------- | --------- | ----------- | ----------- | ----------- |
 | DO          | DO          | 12:30-12:30 | 6:30-6:30 | 12:30-12:30 | 12:30-12:30 | DO          |
