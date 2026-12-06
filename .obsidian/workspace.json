@@ -40,12 +40,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hubble Space/Menu/Menu Creation.md",
+                "file": "Hubble Space/Staff/Schedule employees.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Menu Creation"
+              "title": "Schedule employees"
             }
           }
         ],
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Hubble Space/Menu/Menu Creation.md",
+                "file": "Hubble Space/Staff/Schedule employees.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,9 +202,9 @@
   },
   "active": "54bfa50b6674544b",
   "lastOpenFiles": [
+    "Hubble Space/Menu/Menu Creation.md",
     "Hubble Space/Staff/Schedule employees.md",
     "Hubble Space/Schedule/Schedule.md",
-    "Hubble Space/Menu/Menu Creation.md",
     "Hubble Space/Sin título.base",
     "Hubble Space/Timeline",
     "Hubble Space/Menu",
