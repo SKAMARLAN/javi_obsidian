@@ -1,7 +1,7 @@
 Why you want to change? System operational is not good
 Is he able to work in 15 January?
-Which section of the kitchen are you more confidence?
+Which section of the kitchen are you more confidence? Grill, hot side of kitchen
 Our schedule?
 You can dealing with a team of 5 person in some moments?
 Are you worry about western food? Tell me experience with it
-What do you tell to your employees when tey commit some mistake?
+What do you tell to your employees when tey commit some mistake? Make new plate and talk 
