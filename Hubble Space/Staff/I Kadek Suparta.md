@@ -4,4 +4,4 @@ Able to work in our shifts?
 Able to join in middle january?
 Tell me your experience in western food
 
-Recommendadion is cdp, snior cook
+Recommendadion is not cdp, junior cook
