@@ -18,38 +18,21 @@
             }
           },
           {
-            "id": "d539c257c2dc320c",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Sin título.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Sin título"
-            }
-          },
-          {
             "id": "54bfa50b6674544b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hubble Space/Staff/Sin título.md",
+                "file": "Hubble Space/Staff/I Putu Yoga Pratama.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sin título"
+              "title": "I Putu Yoga Pratama"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -172,7 +155,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Hubble Space/Staff/Sin título.md",
+                "file": "Hubble Space/Staff/I Putu Yoga Pratama.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,7 +186,7 @@
   "active": "54bfa50b6674544b",
   "lastOpenFiles": [
     "Hubble Space/Menu/Menu Creation.md",
-    "Hubble Space/Staff/Sin título.md",
+    "Hubble Space/Staff/I Putu Yoga Pratama.md",
     "Hubble Space/Staff/Schedule employees.md",
     "Hubble Space/Schedule/Schedule.md",
     "Hubble Space/Sin título.base",
