@@ -5,3 +5,6 @@ Our schedule? Yes
 You can dealing with a team of 5 person in some moments? Not yet
 Are you worry about western food? Tell me experience with it
 What do you tell to your employees when tey commit some mistake? Make new plate and talk with the employees
+
+
+NOT CDP, maybe senior cook
