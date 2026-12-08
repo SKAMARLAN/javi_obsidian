@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ef6465749ff6a525",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nueva pestaña"
-            }
-          },
-          {
             "id": "54bfa50b6674544b",
             "type": "leaf",
             "state": {
@@ -31,8 +21,7 @@
               "title": "I Putu Yoga Pratama"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
