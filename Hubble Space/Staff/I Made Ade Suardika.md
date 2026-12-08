@@ -8,3 +8,5 @@ What do you tell to your employees when tey commit some mistake? Make new plate 
 
 
 NOT CDP, maybe senior cook
+
+Recommendation is no
