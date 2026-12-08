@@ -1,4 +1,4 @@
-Why you want to change Luna?
+Why you want to change? System operational is not good
 Is he able to work in 15 January?
 Which section of the kitchen are you more confidence?
 Our schedule?
