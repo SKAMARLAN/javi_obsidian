@@ -4,6 +4,8 @@
 
 2. **Teamwork vs. Ego:** Your station is completely clean and quiet, but the another cook is busy. What do you do?
 
-	R. 
+	R. Help the others section
 
 3. **Standards:** You notice a Junior Cook using a dirty cutting board or leaving meat out of the fridge during service. How do you handle it?
+
+	R. He will put the things in nthe proper place and advice the junior cook to fix it next time
