@@ -16,4 +16,4 @@
 
 5. **Supporting the Head Chef:** The Head Chef is stuck in a meeting or dealing with suppliers, and a VIP table complains about a dish. How do you handle the situation from start to finish?
 
-	R. Apologize and try to change the dish and give the opportunity, 
+	R. Apologize and try to change the dish and give the opportunity.
