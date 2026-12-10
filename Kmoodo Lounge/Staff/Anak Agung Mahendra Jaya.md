@@ -1,6 +1,10 @@
 1. **Crisis Management:** Two cooks call in sick 30 minutes before a full Saturday night service. How do you reorganize the line to survive the shift?
 
+	R. Replace somebody with someone in day off
+
 2. **Conflict Resolution:** Two cooks start arguing and shouting at each other in the middle of service. How do you stop it immediately?
+
+	R. Asking them what going on
 
 3. **Cost & Waste Control:** You notice food costs are high because cooks are throwing away good trimmings. How do you fix this habit on the floor?
 
