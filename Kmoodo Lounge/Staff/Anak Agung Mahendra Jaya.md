@@ -4,9 +4,11 @@
 
 2. **Conflict Resolution:** Two cooks start arguing and shouting at each other in the middle of service. How do you stop it immediately?
 
-	R. Asking them what going on
+	R. Asking them what going on, ask customers is the feel annoying, try to make them happy, try to talk little bit after the finish the service
 
 3. **Cost & Waste Control:** You notice food costs are high because cooks are throwing away good trimmings. How do you fix this habit on the floor?
+
+	R. 
 
 4. **Leadership Style:** How do you push the team to work faster and cleaner?
 
