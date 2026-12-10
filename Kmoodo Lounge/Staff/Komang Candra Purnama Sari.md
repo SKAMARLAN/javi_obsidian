@@ -5,8 +5,8 @@
 
 3. **Guiding Juniors:** A Junior Cook on your station keeps making the same mistake during the rush. How do you correct them without killing the kitchen vibe?
 
-	R. 
+	R. She will to report to chef in charge
 
 4. **Teamwork vs. Ego:** Your station is completely clean and quiet, but another cook is drowning in work. What do you do?
 
-5. **Standards:** You notice a Junior Cook using a dirty cutting board or leaving meat out of the fridge during service. How do you handle it?
+	R. Jump to another section to help them
