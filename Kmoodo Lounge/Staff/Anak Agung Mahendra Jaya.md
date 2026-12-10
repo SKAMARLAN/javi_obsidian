@@ -8,8 +8,10 @@
 
 3. **Cost & Waste Control:** You notice food costs are high because cooks are throwing away good trimmings. How do you fix this habit on the floor?
 
-	R. 
+	R. Teach them about how to dont waste food
 
 4. **Leadership Style:** How do you push the team to work faster and cleaner?
+
+	R. 
 
 5. **Supporting the Head Chef:** The Head Chef is stuck in a meeting or dealing with suppliers, and a VIP table complains about a dish. How do you handle the situation from start to finish?
