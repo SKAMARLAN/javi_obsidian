@@ -13,3 +13,5 @@
    
 	   R. Take the time of the plate and try to get the plates at the same time
 
+Recommendation is yes
+
