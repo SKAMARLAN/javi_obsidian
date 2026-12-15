@@ -12,3 +12,4 @@
 3. **Communication:** A table has 4 different main courses across 3 different stations, and your dish is going to take 5 minutes longer than the rest. What do you do?
    
 	   R. Take the time of the plate and try to get the plates at the same time
+
