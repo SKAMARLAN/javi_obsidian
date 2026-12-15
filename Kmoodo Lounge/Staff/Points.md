@@ -1,3 +1,5 @@
+
+
 1. Introduce place and me
 2. Timeline of the place
 3. Schedule and availability
