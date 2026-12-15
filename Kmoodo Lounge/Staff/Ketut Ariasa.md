@@ -1,11 +1,12 @@
-1. **Following Orders:** The Chef asks you to prep something, and you don't fully understand how he wants. What do you do?
+
+1. **The Rush:** It is Saturday night, 100% full, and your station is running low on prep. What is your exact move before you run out completely?
    
 	   R.
 
-1. **Mistakes & Honesty:** You accidentally burn a batch of sauce or drop a tray of prepped food, and nobody saw it. What do you do next?
+1. **Teamwork vs. Ego:** Your station is completely clean and quiet, but the Steward or another cook is drowning in work. What do you do?
    
 	   R.
 
-1. **Speed vs. Quality:** You are moving too slow on your prep list, service starts in 15 minutes, and you won't be able to finish some of the preparations on time. What do you do?
+1. **Standards:** You notice a Junior Cook using a dirty cutting board or leaving meat out of the fridge during service. How do you handle it?
    
 	   R.
