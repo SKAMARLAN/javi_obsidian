@@ -1,7 +1,7 @@
 
 1. **The Rush:** It is Saturday night, 100% full, and your station is running low on prep. What is your exact move before you run out completely?
    
-	   R.
+	   R.Ask for the chef about and notice the plates i dont have
 
 1. **Teamwork vs. Ego:** Your station is completely clean and quiet, but the Steward or another cook is drowning in work. What do you do?
    
