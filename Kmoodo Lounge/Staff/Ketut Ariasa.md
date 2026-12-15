@@ -5,8 +5,8 @@
 
 1. **Teamwork vs. Ego:** Your station is completely clean and quiet, but the Steward or another cook is drowning in work. What do you do?
    
-	   R.
+	   R. Help them 
 
 1. **Standards:** You notice a Junior Cook using a dirty cutting board or leaving meat out of the fridge during service. How do you handle it?
    
-	   R.
+	   R. He will tell the junior cook and inform the chef 
