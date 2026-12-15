@@ -12,4 +12,4 @@ Preparing food, working in the frier
 
 3. **Speed vs. Quality:** You are moving too slow on your prep list, service starts in 15 minutes, and you won't be able to finish some of the preparations on time. What do you do?
    
-	   R.
+	   R. Tell to chef in charge we will have delay
