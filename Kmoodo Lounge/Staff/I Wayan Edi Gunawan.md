@@ -9,3 +9,32 @@
 1. **Communication:** A table has 4 different main courses across 3 different stations, and your dish is going to take 5 minutes longer than the rest. What do you do?
    
 	   R.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- **Kontrol Stasiun (Station Control):** Anda tiba untuk giliran kerja Anda dan melihat giliran sebelumnya meninggalkan stasiun Anda dalam keadaan belum siap. Layanan dimulai dalam 1 jam. Apa yang Anda lakukan?
+    
+- **J.**
+    
+- **Limbah Makanan & Kualitas (Food Waste & Quality):** Anda membuka sekotak bahan makanan dan baunya tidak sedap, tetapi itu adalah satu-satunya stok yang tersisa untuk layanan malam ini. Apa keputusan Anda?
+    
+- **J.**
+    
+- **Komunikasi (Communication):** Sebuah meja memesan 4 hidangan utama yang berbeda di 3 stasiun berbeda, dan hidangan Anda akan memakan waktu 5 menit lebih lama dari yang lain. Apa yang Anda lakukan?
+    
+- **J.** 
