@@ -4,11 +4,11 @@
 
 1. **Food Waste & Quality:** You open a box of food and it smells bad, but it's the only stock left for tonight's service. What is your decision?
    
-	   R.
+	   R. Throw on bin, cancel the plate and prepare more
 
 1. **Communication:** A table has 4 different main courses across 3 different stations, and your dish is going to take 5 minutes longer than the rest. What do you do?
    
-	   R.
+	   R. Cook first the dish and let them know about to cook other things
 
 
 
