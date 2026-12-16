@@ -8,4 +8,4 @@
 
 1. **Communication:** A table has 4 different main courses across 3 different stations, and your dish is going to take 5 minutes longer than the rest. What do you do?
    
-	   R.
+	   R. Reduce the time to prepare that food
