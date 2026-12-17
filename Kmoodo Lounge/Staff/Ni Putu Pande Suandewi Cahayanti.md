@@ -8,4 +8,4 @@
 
 1. **Standards:** You notice a Junior Cook using a leaving meat out of the fridge during service. How do you handle it?
    
-	   R. Teach the jr.cook 
+	   R. Teach the jr.cook to make the decision good
