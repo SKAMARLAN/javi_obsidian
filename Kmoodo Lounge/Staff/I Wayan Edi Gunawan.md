@@ -27,6 +27,8 @@
 
 
 
+
+
 - **Kontrol Stasiun (Station Control):** Anda tiba untuk giliran kerja Anda dan melihat giliran sebelumnya meninggalkan stasiun Anda dalam keadaan belum siap. Layanan dimulai dalam 1 jam. Apa yang Anda lakukan?
     
 - **J.**
