@@ -1,11 +1,7 @@
 1. **The Rush:** It is Saturday night, 100% full, and your section is running low on prep. What is your exact move before you run out completely?
    
-	   R.
+	   R.If it possible, prepare, if not, cancel thah dish
 
-1. **Teamwork vs. Ego:** Your station is completely quiet, but another cook is busy in work. What do you do?
-   
-	   R.
+2. **Teamwork vs. Ego:** Your station is completely quiet, cook is busy in work. What do you do?
 
-1. **Standards:** You notice a Junior Cook leaving meat out of the fridge during service. How do you handle it?
-   
-	   R.
+3. **Standards:** You notice a Junior Cook using a dirty cutting board or leaving meat out of the fridge during service. How do you handle it?
